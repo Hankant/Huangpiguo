@@ -1,0 +1,61 @@
+# 黄皮果 · Codex Pet
+
+黄皮果是一只以真实橘猫为原型制作的开源 Codex 像素宠物。它保留了黄皮果头较小、身体圆润偏胖、大眼睛和高高翘起的环纹尾巴等特征。
+
+![黄皮果动画总览](preview/contact-sheet.png)
+
+## 已完成动画
+
+- 待机
+- 向右移动
+- 向左移动
+- 挥爪
+- 跳跃
+- 等待输入
+- 工作中
+- 审阅
+
+失败/困惑动画目前使用静态占位，16 个注视方向尚未制作。当前发布版使用 Codex v1 宠物精灵图格式。
+
+## 安装
+
+仓库中的 `codex-pet/huangpiguo` 是可直接安装的宠物目录。
+
+### Windows
+
+```powershell
+New-Item -ItemType Directory -Path "$HOME\.codex\pets\huangpiguo" -Force
+Copy-Item -Path ".\codex-pet\huangpiguo\*" -Destination "$HOME\.codex\pets\huangpiguo" -Recurse -Force
+```
+
+### macOS / Linux
+
+```bash
+mkdir -p ~/.codex/pets/huangpiguo
+cp -R codex-pet/huangpiguo/* ~/.codex/pets/huangpiguo/
+```
+
+安装后进入 Codex 的 `Settings → Pets`，刷新宠物列表并选择“黄皮果”。如果没有立即出现，请重启 Codex。
+
+## 文件格式
+
+- `spritesheet.webp`：1536 × 1872、RGBA、8 列 × 9 行
+- 单帧尺寸：192 × 208
+- `pet.json`：宠物名称、描述和精灵图路径
+
+## 项目结构
+
+```text
+.
+├── codex-pet/huangpiguo/
+│   ├── pet.json
+│   └── spritesheet.webp
+├── preview/contact-sheet.png
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
+```
+
+## 许可与说明
+
+代码和仓库文档使用 [MIT License](LICENSE)。黄皮果角色来源于作者的真实猫咪。本项目是社区独立项目，与 OpenAI 不存在隶属或官方合作关系。

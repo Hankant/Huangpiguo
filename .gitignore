@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+
+# Local generation and validation artifacts
+hatch-runs/
+huangpiguo-v2-run/
+huangpiguo-v2-validation-v1.json
+
+# Superseded browser-pet prototype retained locally
+assets/
+index.html
+pet.js
+styles.css
