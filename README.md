@@ -2,11 +2,13 @@
 
 黄皮果是一只以真实橘猫为原型制作的开源 Codex 宠物。它保留了黄皮果头较小、身体圆润偏胖、大眼睛和高高翘起的环纹尾巴等特征。
 
+当前版本：**v2.1.0**（2026-07-16）。查看[更新说明](CHANGELOG.md)和[更新指南](UPDATE_GUIDE.md)。
+
 ![黄皮果动画总览](preview/contact-sheet.png)
 
 ## 已完成动画
 
-- 待机
+- 待机时持续趴睡，只有轻微呼吸变化
 - 向右移动
 - 向左移动
 - 挥爪
@@ -16,7 +18,6 @@
 - 审阅（从趴睡逐步起身并恢复站立）
 - 失败/沮丧反应
 - 挥爪保持为独立的短暂动作
-- 从站立、屈腿到趴下闭眼休息的完整待机过渡
 - 拖动时朝左或朝右奔跑
 - 16 个顺时针注视方向
 
@@ -42,6 +43,8 @@ cp -R codex-pet/huangpiguo/* ~/.codex/pets/huangpiguo/
 
 安装后进入 Codex 的 `Settings → Pets`，刷新宠物列表并选择“黄皮果”。如果没有立即出现，请重启 Codex。
 
+已经安装过旧版？请按[更新指南](UPDATE_GUIDE.md)覆盖原宠物目录，避免同时出现重复版本。
+
 ## 文件格式
 
 - `spritesheet.webp`：1536 × 2288、RGBA、8 列 × 11 行
@@ -58,6 +61,8 @@ cp -R codex-pet/huangpiguo/* ~/.codex/pets/huangpiguo/
 │   ├── pet.json
 │   └── spritesheet.webp
 ├── preview/contact-sheet.png
+├── CHANGELOG.md
+├── UPDATE_GUIDE.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
