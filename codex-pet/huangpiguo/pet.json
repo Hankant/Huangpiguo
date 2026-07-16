@@ -1,7 +1,7 @@
 {
   "id": "huangpiguo",
   "displayName": "黄皮果",
-  "description": "橘猫黄皮果，支持完整的站立到趴下休息过渡、左右拖动奔跑和 16 个注视方向",
+  "description": "橘猫黄皮果：waiting 打哈欠、running 趴睡、review 起身，保留独立挥爪和 16 个注视方向",
   "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }
